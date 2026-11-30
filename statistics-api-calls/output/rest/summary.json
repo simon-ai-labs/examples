@@ -1,0 +1,641 @@
+[
+  {
+    "Operation": "get_capabilities",
+    "Case": "capabilities",
+    "Expected": "surveys listed, production deliveries off",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1618
+  },
+  {
+    "Operation": "ping_core",
+    "Case": "entry-point",
+    "Expected": "reachable",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 232
+  },
+  {
+    "Operation": "list_surveys",
+    "Case": "surveys",
+    "Expected": "at least one survey",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 935
+  },
+  {
+    "Operation": "get_survey_requirements",
+    "Case": "verdiensterhebung-v4",
+    "Expected": "requirements with a complete example",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1104
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "requirements-example",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1100
+  },
+  {
+    "Operation": "generate_verdiensterhebung_xml",
+    "Case": "requirements-example",
+    "Expected": "a DatML/RAW document",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1079
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "requirements-example",
+    "Expected": "valid, test delivery",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1086
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "requirements-example",
+    "Expected": "valid at level data with the survey description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 4690
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 47
+  },
+  {
+    "Operation": "generate_verdiensterhebung_xml",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "a DatML/RAW document",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1109
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "valid, test delivery",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1093
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "valid at level data with the survey description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1129
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1060
+  },
+  {
+    "Operation": "generate_verdiensterhebung_xml",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "a DatML/RAW document",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1102
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "valid, test delivery",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1083
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "valid at level data with the survey description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1130
+  },
+  {
+    "Operation": "get_survey_requirements",
+    "Case": "verdiensterhebung-v3",
+    "Expected": "requirements with a complete example",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1053
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "requirements-example",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1094
+  },
+  {
+    "Operation": "generate_verdiensterhebung_xml",
+    "Case": "requirements-example",
+    "Expected": "a DatML/RAW document",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1101
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "requirements-example",
+    "Expected": "valid, test delivery",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1085
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "requirements-example",
+    "Expected": "valid at level data with the survey description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1114
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1087
+  },
+  {
+    "Operation": "generate_verdiensterhebung_xml",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "a DatML/RAW document",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1085
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "valid, test delivery",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1102
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "verdiensterhebung-2026-04",
+    "Expected": "valid at level data with the survey description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1129
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1076
+  },
+  {
+    "Operation": "generate_verdiensterhebung_xml",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "a DatML/RAW document",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1303
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "valid, test delivery",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 892
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "verdiensterhebung-2026-04-berichtigung",
+    "Expected": "valid at level data with the survey description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1135
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "geschlecht-9",
+    "Expected": "not valid, invalid_key at meldungen[0].personen[0].geschlecht",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "findings invalid_key",
+    "Milliseconds": 1069
+  },
+  {
+    "Operation": "generate_verdiensterhebung_xml",
+    "Case": "geschlecht-9",
+    "Expected": "422 validation_failed",
+    "Status": 422,
+    "Passed": true,
+    "Detail": "validation_failed: The request does not meet the delivery agreement; no document was generated.",
+    "Milliseconds": 1097
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "berichtsempfaenger-17",
+    "Expected": "not valid, invalid_key at meldungen[0].berichtsempfaenger",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "findings invalid_key",
+    "Milliseconds": 1076
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "no-person-record",
+    "Expected": "not valid, required at meldungen[0].personen",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "findings required",
+    "Milliseconds": 1084
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "empty-request",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1121
+  },
+  {
+    "Operation": "validate_verdiensterhebung",
+    "Case": "unknown-version",
+    "Expected": "404 unsupported_survey",
+    "Status": 404,
+    "Passed": true,
+    "Detail": "unsupported_survey: Survey \u0027verdiensterhebung\u0027 in version \u00279\u0027 is not implemented. GET /api/v1/surveys lists what is.",
+    "Milliseconds": 1089
+  },
+  {
+    "Operation": "list_survey_descriptions",
+    "Case": "0689",
+    "Expected": "at least one description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 4395
+  },
+  {
+    "Operation": "get_survey_description",
+    "Case": "1068921400499-0001",
+    "Expected": "features and record types",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 80
+  },
+  {
+    "Operation": "parse_survey_identifier",
+    "Case": "resource-key-106892140049999000001",
+    "Expected": "valid key of survey 1068921400499",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1083
+  },
+  {
+    "Operation": "get_survey_description",
+    "Case": "1068921400499-0002",
+    "Expected": "features and record types",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1101
+  },
+  {
+    "Operation": "parse_survey_identifier",
+    "Case": "resource-key-106892140049999000002",
+    "Expected": "valid key of survey 1068921400499",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1088
+  },
+  {
+    "Operation": "get_survey_description",
+    "Case": "1068921400499-0003",
+    "Expected": "features and record types",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1085
+  },
+  {
+    "Operation": "parse_survey_identifier",
+    "Case": "resource-key-106892140049999000003",
+    "Expected": "valid key of survey 1068921400499",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1084
+  },
+  {
+    "Operation": "get_survey_description",
+    "Case": "1068921400499-0004",
+    "Expected": "features and record types",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1101
+  },
+  {
+    "Operation": "parse_survey_identifier",
+    "Case": "resource-key-106892140049999000004",
+    "Expected": "valid key of survey 1068921400499",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1081
+  },
+  {
+    "Operation": "parse_survey_identifier",
+    "Case": "survey-id-1068921400499",
+    "Expected": "valid survey id of statistic 0689",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1093
+  },
+  {
+    "Operation": "parse_survey_identifier",
+    "Case": "two-digits",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The value must consist of digits only: 13 for a survey id, 21 or 27 for a resource key, 10 for the key of a common resource.",
+    "Milliseconds": 1088
+  },
+  {
+    "Operation": "get_survey_description",
+    "Case": "short-survey-id",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: erhebungsId must be a survey id of 13 digits, for example 1068921400499.",
+    "Milliseconds": 1090
+  },
+  {
+    "Operation": "validate_survey_delivery",
+    "Case": "verdiensterhebung-generic",
+    "Expected": "valid, CORE.inspector applied",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1182
+  },
+  {
+    "Operation": "generate_survey_xml",
+    "Case": "verdiensterhebung-generic",
+    "Expected": "a DatML/RAW document",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1029
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "verdiensterhebung-generic",
+    "Expected": "valid, test delivery",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1091
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "verdiensterhebung-generic",
+    "Expected": "valid at level data with the survey description",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1113
+  },
+  {
+    "Operation": "validate_survey_delivery",
+    "Case": "geschlecht-9",
+    "Expected": "not valid, CORE.inspector 43010",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "findings inspector_error (43010)",
+    "Milliseconds": 1079
+  },
+  {
+    "Operation": "validate_survey_delivery",
+    "Case": "unknown-data-group",
+    "Expected": "not valid, unknown_data_group",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "findings unknown_data_group",
+    "Milliseconds": 1220
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "generated-document",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 953
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "data-level",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1109
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "syntax-only",
+    "Expected": "valid",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 1100
+  },
+  {
+    "Operation": "validate_delivery_xml",
+    "Case": "mismatched-tag",
+    "Expected": "not valid, malformed_xml",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "findings malformed_xml, schema_violation",
+    "Milliseconds": 1069
+  },
+  {
+    "Operation": "inspect_delivery_locally",
+    "Case": "not-datml-raw",
+    "Expected": "not valid, CORE.inspector 14001",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "findings inspector_error (13001), inspector_error (14001)",
+    "Milliseconds": 1198
+  },
+  {
+    "Operation": "translate_protocol",
+    "Case": "synthetic-protocol",
+    "Expected": "accepted, check level 4",
+    "Status": 200,
+    "Passed": true,
+    "Detail": "no findings",
+    "Milliseconds": 998
+  },
+  {
+    "Operation": "translate_protocol",
+    "Case": "not-datml-res",
+    "Expected": "422 protocol_unreadable",
+    "Status": 422,
+    "Passed": true,
+    "Detail": "protocol_unreadable: The document is not a DatML-RES-D check protocol: neither DatML/RES 2.1 of XStatistik 2.1.0 nor DatML/RES 1.0.",
+    "Milliseconds": 1074
+  },
+  {
+    "Operation": "list_released_surveys",
+    "Case": "credentials-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1111
+  },
+  {
+    "Operation": "get_survey_resource",
+    "Case": "delivery-agreement-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1100
+  },
+  {
+    "Operation": "get_survey_resource",
+    "Case": "survey-description-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1074
+  },
+  {
+    "Operation": "get_common_resource",
+    "Case": "schema-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1101
+  },
+  {
+    "Operation": "get_common_resource",
+    "Case": "meta-description-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1064
+  },
+  {
+    "Operation": "check_delivery_officially",
+    "Case": "all-levels-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1106
+  },
+  {
+    "Operation": "check_delivery_officially",
+    "Case": "syntax-only-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1089
+  },
+  {
+    "Operation": "check_delivery_officially",
+    "Case": "gzip-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1092
+  },
+  {
+    "Operation": "submit_delivery",
+    "Case": "test-delivery-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1111
+  },
+  {
+    "Operation": "get_delivery_protocol",
+    "Case": "entry-stamp-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1111
+  },
+  {
+    "Operation": "get_delivery_protocol",
+    "Case": "datml-res-1-0-without-credentials",
+    "Expected": "400 invalid_request",
+    "Status": 400,
+    "Passed": true,
+    "Detail": "invalid_request: The request does not match the contract of this operation.",
+    "Milliseconds": 1057
+  }
+]
