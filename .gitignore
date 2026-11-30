@@ -13,5 +13,6 @@ obj/
 
 # Walkthrough output
 output/
-# The filing walkthrough keeps its recorded runs against production.
+# The filing and statistics walkthroughs keep their recorded runs.
 !filing-api-calls/output/
+!statistics-api-calls/output/

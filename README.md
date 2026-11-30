@@ -1,6 +1,6 @@
 # Simon AI Service Examples
 
-Sample code for three services. Each section below opens with a click and holds everything about one
+Sample code for four services. Each section below opens with a click and holds everything about one
 service: its project, the copy-paste prompt for building your own tool with an AI assistant, what the
 walkthrough covers and how to run it.
 
@@ -9,6 +9,7 @@ walkthrough covers and how to run it.
 | European & German E-Invoicing Service | Validates, reads, generates, converts and renders XRechnung, ZUGFeRD, Peppol and EN 16931 electronic invoices | [Service](https://invoice-service-api.simon-ai-enterprise.de) · [API documentation](https://invoice-service-api.simon-ai-enterprise.de/docs/) |
 | Pillar Two & CbC Reporting Service (development) | Validates, reads and generates OECD Pillar Two GloBE Information Returns (GIR) and validates and reads Country-by-Country Reports (CbCR) | [Service](https://minimum-tax-api-dev.simon-ai-enterprise.de) · [API documentation](https://minimum-tax-api-dev.simon-ai-enterprise.de/docs/) |
 | German Tax Filing Service | Checks, prints and test-transmits German tax filings to ELSTER | [Service](https://filing-service-api.simon-ai-enterprise.de) · [API documentation](https://filing-service-api.simon-ai-enterprise.de/docs/) |
+| German Statistics Filing Service (development) | Checks, generates and transmits statistical reports (DatML/RAW) through eSTATISTIK.core, starting with the Verdiensterhebung | [Service](https://dev.statistics-filing-service-api.simon-ai-enterprise.de) · [API documentation](https://dev.statistics-filing-service-api.simon-ai-enterprise.de/docs/) |
 
 ## Prerequisites and build
 
@@ -196,6 +197,36 @@ dotnet run --project filing-api-calls/filing-api-calls.csproj -- https://filing-
 ```
 
 An API key can follow the URL; `rest`, `mcp` or `perf` before it runs one part only. The settings can also come from `FILING_API_BASE_URL`, `FILING_API_KEY`, `FILING_SIMULATE`, `FILING_TEST_CERTIFICATE` and `FILING_PERF_*`.
+
+</details>
+
+<details>
+<summary><strong>German Statistics Filing Service</strong> — <code>statistics-api-calls</code></summary>
+
+### Project
+
+**[statistics-api-calls](statistics-api-calls/)**: .NET console walkthrough for the German Statistics Filing Service over REST and MCP, built the same way as the other samples: routes, parameters and request bodies come from `/openapi/v1.json`, and each MCP tool has the name of its REST operation. Requests are paced below the subscription's limit of 60 per minute. Nothing is transmitted to eSTATISTIK.core: the .CORE operations are only called without credentials. Details in [statistics-api-calls/README.md](statistics-api-calls/README.md).
+
+### Business cases in the walkthrough
+
+| Step | Endpoint · MCP tool | Expected result |
+|---|---|---|
+| Service | `GET /api/v1/capabilities` · `get_capabilities`, `POST /api/v1/core/ping` · `ping_core` | Surveys listed, production deliveries off, entry point reachable. |
+| Check, generate and inspect a Verdiensterhebung | `validate_verdiensterhebung` → `generate_verdiensterhebung_xml` → `validate_delivery_xml` → `inspect_delivery_locally` | For versions 4 and 3, the requirements example and every contract example are valid and become a DatML/RAW test delivery that passes CORE.inspector. Saved under `output/<transport>/xml/`. |
+| Refuse bad data | same operations | Wrong keys, no person record, an empty request and an unknown version are reported with the expected finding or error. |
+| Survey database and general model | `list_survey_descriptions`, `get_survey_description`, `parse_survey_identifier`, `validate_survey_delivery`, `generate_survey_xml` | Descriptions of statistic 0689, every listed resource key parsed again, the general JSON model checked and generated. |
+| Documents and protocols | `validate_delivery_xml`, `inspect_delivery_locally`, `translate_protocol` | Contract examples valid, broken documents reported. |
+| Nothing without credentials | `check_delivery_officially`, `submit_delivery` and the other .CORE operations | `400 invalid_request` before anything is sent. |
+
+Against the dev deployment of 2026-11-30 (simon-ai-labs/statistics-filing-service-api#26), all 71 steps pass over REST and over MCP. The recorded runs are under [statistics-api-calls/output](statistics-api-calls/output/).
+
+### Run the walkthrough
+
+```bash
+dotnet run --project statistics-api-calls/statistics-api-calls.csproj -- https://dev.statistics-filing-service-api.simon-ai-enterprise.de <YOUR_API_KEY>
+```
+
+`rest` or `mcp` before the URL runs one transport only. The settings can also come from `STATISTICS_API_BASE_URL`, `STATISTICS_API_KEY` and `STATISTICS_REQUESTS_PER_MINUTE`.
 
 </details>
 

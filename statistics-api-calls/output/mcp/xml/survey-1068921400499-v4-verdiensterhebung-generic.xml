@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DatML-RAW-D version="2.1" xmlns="http://www.destatis.de/schema/datml-raw/2.0/de">
+  <optionen>
+    <test kennung="100" />
+  </optionen>
+  <protokoll>
+    <dokumentinstanz>
+      <datum>20261130</datum>
+      <uhrzeit>193659</uhrzeit>
+      <anwendung>
+        <anwendungsname>German Statistics Filing API</anwendungsname>
+        <version>1.0</version>
+        <hersteller>SIMON AI LABS</hersteller>
+      </anwendung>
+    </dokumentinstanz>
+  </protokoll>
+  <absender>
+    <kennung klasse="MELDID">00000000</kennung>
+    <identifikation>
+      <identitaet>
+        <organisation>
+          <name>Beispiel Lohnbüro GmbH</name>
+        </organisation>
+      </identitaet>
+      <adresse>
+        <strasse>Musterweg</strasse>
+        <hausnummer>1</hausnummer>
+        <postleitzahl>00000</postleitzahl>
+        <ort>Musterstadt</ort>
+      </adresse>
+    </identifikation>
+    <kontakt>
+      <identitaet>
+        <person>
+          <nachname>Beispiel</nachname>
+        </person>
+      </identitaet>
+      <telefon>0000 000000</telefon>
+      <email>meldung@example.invalid</email>
+    </kontakt>
+  </absender>
+  <empfaenger>
+    <kennung klasse="STAID">99</kennung>
+  </empfaenger>
+  <nachricht>
+    <nachrichtenID>2026-04-betrieb-1</nachrichtenID>
+    <erhebung>
+      <kennung klasse="ERHID">0689</kennung>
+    </erhebung>
+    <berichtszeitraum>
+      <jahr>2026</jahr>
+      <monat>04</monat>
+    </berichtszeitraum>
+    <berichtspflichtiger>
+      <kennung klasse="MELDID"></kennung>
+      <identifikation>
+        <identitaet>
+          <organisation>
+            <name>Beispiel Fertigung AG</name>
+          </organisation>
+        </identitaet>
+        <adresse>
+          <postleitzahl>00000</postleitzahl>
+          <ort>Musterstadt</ort>
+        </adresse>
+      </identifikation>
+      <kontakt>
+        <identitaet>
+          <person>
+            <nachname>Muster</nachname>
+          </person>
+        </identitaet>
+      </kontakt>
+    </berichtspflichtiger>
+    <berichtsempfaenger>
+      <kennung klasse="STAID">06</kennung>
+    </berichtsempfaenger>
+    <datenattribute dezimalzeichen="," tausender-trennzeichen="." />
+    <hmm name="BerichtseinheitID">
+      <wert>000000000</wert>
+    </hmm>
+    <datensegment>
+      <meldungsID>2026-04-1</meldungsID>
+      <satz>
+        <mm name="Satzart">
+          <wert>B</wert>
+        </mm>
+        <mm name="Tarifbindung">
+          <wert>1</wert>
+        </mm>
+        <mm name="KonjunkturellKurz">
+          <wert>0</wert>
+        </mm>
+        <mm name="Bemerkungen">
+          <wert>Synthetische Beispieldaten</wert>
+        </mm>
+      </satz>
+      <satz>
+        <mm name="Satzart">
+          <wert>P</wert>
+        </mm>
+        <mm name="Personalnummer">
+          <wert>P-0001</wert>
+        </mm>
+        <mm name="Geschlecht">
+          <wert>2</wert>
+        </mm>
+        <mm name="Geburtsdatum">
+          <wert>031985</wert>
+        </mm>
+        <mm name="Staatsangehoerigkeit">
+          <wert>000</wert>
+        </mm>
+        <mm name="Eintrittsdatum">
+          <wert>092015</wert>
+        </mm>
+        <mm name="Personengruppe">
+          <wert>101</wert>
+        </mm>
+        <mm name="Taetigkeitsschluessel">
+          <wert>251024211</wert>
+        </mm>
+        <mm name="Arbeitsstundenbezahlt">
+          <wert>160,00</wert>
+        </mm>
+        <mm name="Ueberstundenbezahlt">
+          <wert>4,50</wert>
+        </mm>
+        <mm name="MverdienstGesamt">
+          <wert>4250,00</wert>
+        </mm>
+        <mm name="MverdienstDavonSonstBez">
+          <wert>0,00</wert>
+        </mm>
+        <mm name="MverdienstDavonUeberstd">
+          <wert>135,20</wert>
+        </mm>
+        <mm name="MverdienstDavonZuschlaege">
+          <wert>80,00</wert>
+        </mm>
+        <mm name="MverdienstDavonEntgeltumwandlung">
+          <wert>100,00</wert>
+        </mm>
+      </satz>
+      <satz>
+        <mm name="Satzart">
+          <wert>P</wert>
+        </mm>
+        <mm name="Personalnummer">
+          <wert>P-0002</wert>
+        </mm>
+        <mm name="Geschlecht">
+          <wert>1</wert>
+        </mm>
+        <mm name="Geburtsdatum">
+          <wert>111979</wert>
+        </mm>
+        <mm name="Staatsangehoerigkeit">
+          <wert>000</wert>
+        </mm>
+        <mm name="Eintrittsdatum">
+          <wert>012008</wert>
+        </mm>
+        <mm name="Personengruppe">
+          <wert>800</wert>
+        </mm>
+        <mm name="Berufsschluessel">
+          <wert>999999999</wert>
+        </mm>
+        <mm name="Arbeitsstundenbezahlt">
+          <wert>173,00</wert>
+        </mm>
+        <mm name="Ueberstundenbezahlt">
+          <wert>0,00</wert>
+        </mm>
+        <mm name="MverdienstGesamt">
+          <wert>5100,00</wert>
+        </mm>
+        <mm name="MverdienstDavonSonstBez">
+          <wert>0,00</wert>
+        </mm>
+        <mm name="MverdienstDavonUeberstd">
+          <wert>0,00</wert>
+        </mm>
+        <mm name="MverdienstDavonZuschlaege">
+          <wert>0,00</wert>
+        </mm>
+        <mm name="MverdienstDavonEntgeltumwandlung">
+          <wert>0,00</wert>
+        </mm>
+      </satz>
+    </datensegment>
+  </nachricht>
+</DatML-RAW-D>

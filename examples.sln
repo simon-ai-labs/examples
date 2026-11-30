@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "filing-api-calls", "filing-
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "minimum-api-calls", "minimum-api-calls\minimum-api-calls.csproj", "{5123DC21-A3A8-4A9C-AF7D-E63FCA90BE74}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "statistics-api-calls", "statistics-api-calls\statistics-api-calls.csproj", "{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{5123DC21-A3A8-4A9C-AF7D-E63FCA90BE74}.Release|x64.Build.0 = Release|Any CPU
 		{5123DC21-A3A8-4A9C-AF7D-E63FCA90BE74}.Release|x86.ActiveCfg = Release|Any CPU
 		{5123DC21-A3A8-4A9C-AF7D-E63FCA90BE74}.Release|x86.Build.0 = Release|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Debug|x64.Build.0 = Debug|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Debug|x86.Build.0 = Debug|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Release|x64.ActiveCfg = Release|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Release|x64.Build.0 = Release|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Release|x86.ActiveCfg = Release|Any CPU
+		{37FE4160-4F4E-4FB8-A4CB-8C2CC077F278}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
